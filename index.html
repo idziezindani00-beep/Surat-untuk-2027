@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surat untuk 2027 ☁️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(
+    180deg,
+    #77baff,
+    #a9d8ff,
+    #d7edff,
+    #f0f8ff
+  );
+  color: #28527a;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.star {
+  position: absolute;
+  color: white;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .3; transform: scale(.8); }
+  to { opacity: 1; transform: scale(1.3); }
+}
+
+.cloud {
+  position: fixed;
+  font-size: 75px;
+  opacity: .7;
+  animation: moveCloud 25s linear infinite;
+  pointer-events: none;
+}
+
+.cloud.one {
+  top: 12%;
+  left: -120px;
+}
+
+.cloud.two {
+  top: 55%;
+  right: -120px;
+  animation-delay: -12s;
+}
+
+@keyframes moveCloud {
+  from { transform: translateX(-10px); }
+  to { transform: translateX(110vw); }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: auto;
+  padding: 35px 20px 60px;
+  text-align: center;
+}
+
+.label {
+  display: inline-block;
+  background: rgba(255,255,255,.5);
+  padding: 9px 20px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(42px, 10vw, 75px);
+  color: white;
+  text-shadow: 3px 5px 15px #559bd0;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #386b99;
+  line-height: 1.7;
+}
+
+.illustration {
+  margin: 35px auto;
+  font-size: 75px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+.open-btn {
+  border: none;
+  background: white;
+  color: #4788c2;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 20px #649dcc55;
+  transition: .3s;
+}
+
+.open-btn:hover {
+  transform: translateY(-4px);
+  background: #eaf6ff;
+}
+
+.letter {
+  margin-top: 45px;
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 25px;
+  padding: 30px 25px;
+  text-align: left;
+  box-shadow: 0 12px 35px #548fc333;
+  line-height: 1.9;
+}
+
+.letter h2 {
+  text-align: center;
+  color: #478bc4;
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+.letter p {
+  margin-bottom: 17px;
+  font-size: 14px;
+}
+
+.signature {
+  text-align: right;
+  margin-top: 30px;
+  color: #478bc4;
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 35px;
+  font-size: 12px;
+  color: #477ba5;
+  line-height: 2;
+}
+
+.hidden {
+  display: none;
+}
+
+.heart {
+  color: #f18da9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="cloud one">☁️</div>
+<div class="cloud two">☁️</div>
+
+<main class="container">
+
+  <div class="label">A LITTLE LETTER FOR THE FUTURE ✨</div>
+
+  <h1>Dear<br>2027!</h1>
+
+  <p class="subtitle">
+    Sebuah surat kecil untuk tahun yang belum dimulai,<br>
+    dari seseorang yang sedang belajar menjadi lebih baik.
+  </p>
+
+  <div class="illustration">
+    🧸 ☁️ 🧸
+  </div>
+
+  <button class="open-btn" onclick="openLetter()">
+    Buka suratku ♡
+  </button>
+
+  <section class="letter hidden" id="letter">
+
+    <h2>Untuk 2027, dengan segala harapan. ☁️</h2>
+
+    <p>
+      Hai, 2027!
+    </p>
+
+    <p>
+      Akhirnya, kita sampai juga di halaman baru.
+      Rasanya sedikit aneh ya, bagaimana waktu bisa berjalan
+      begitu cepat. Kemarin rasanya masih awal tahun,
+      masih banyak rencana yang ingin dilakukan, masih
+      banyak hal yang ingin dicoba, dan sekarang kita
+      sudah berada di penghujung 2026.
+    </p>
+
+    <p>
+      Sebelum benar-benar memulai perjalanan baru,
+      aku ingin mengucapkan terima kasih kepada 2026.
+      Terima kasih untuk semua cerita, pertemuan,
+      pengalaman, tawa, pelajaran, dan hal-hal kecil
+      yang mungkin dulu terlihat biasa saja,
+      tetapi ternyata punya arti tersendiri.
+    </p>
+
+    <p>
+      Tahun ini tidak selalu berjalan sesuai keinginan.
+      Ada rencana yang berhasil, ada juga yang harus
+      tertunda. Ada hari-hari menyenangkan, ada hari
+      ketika semuanya terasa melelahkan. Namun,
+      dari semua itu aku belajar bahwa setiap perjalanan
+      punya waktunya masing-masing.
+    </p>
+
+    <p>
+      Untuk orang-orang yang pernah hadir di sepanjang
+      2026, terima kasih sudah menjadi bagian dari cerita.
+      Untuk teman-teman yang pernah berbagi tawa,
+      menemani hari-hari sederhana, dan menciptakan
+      kenangan yang tidak terlupakan, semoga kita
+      punya lebih banyak cerita indah di tahun berikutnya.
+    </p>
+
+    <p>
+      Dan untuk 2027, aku tidak meminta semuanya
+      berjalan sempurna. Aku hanya berharap bisa
+      menjalani hari-hari dengan lebih berani,
+      lebih sabar, lebih bijak, dan lebih menghargai
+      setiap proses yang sedang aku jalani.
+    </p>
+
+    <p>
+      Semoga ada banyak kesempatan baru yang datang.
+      Semoga hal-hal yang sedang diperjuangkan
+      perlahan menemukan jalannya. Semoga pertemanan
+      tetap terjaga, keluarga selalu diberi kebahagiaan,
+      dan orang-orang baik selalu punya alasan
+      untuk tersenyum.
+    </p>
+
+    <p>
+      Aku ingin mencoba lebih banyak hal,
+      menciptakan lebih banyak kenangan,
+      belajar dari kesalahan, dan tidak terlalu takut
+      untuk memulai sesuatu yang baru.
+    </p>
+
+    <p>
+      Kalau nanti ada hari yang tidak sesuai harapan,
+      semoga aku tetap ingat bahwa satu hari yang sulit
+      bukan berarti seluruh perjalanan akan buruk.
+      Masih banyak halaman kosong yang bisa ditulis
+      dengan cerita berbeda.
+    </p>
+
+    <p>
+      Jadi, mari kita mulai lagi.
+      Dengan harapan yang baru, semangat yang baru,
+      dan hati yang tetap ingin bertumbuh.
+    </p>
+
+    <p>
+      Selamat datang, 2027.
+      Semoga tahun ini menjadi salah satu cerita
+      terbaik yang pernah kita punya.
+    </p>
+
+    <p>
+      <span class="heart">♡</span>
+      Here's to new beginnings, new memories,
+      and endless little moments.
+    </p>
+
+    <div class="signature">
+      Dengan penuh harapan,<br>
+      Aku, yang masih terus belajar. ☁️
+    </div>
+
+  </section>
+
+  <div class="footer">
+    Made with love and little dreams ✨<br>
+    Goodbye 2026, Hello 2027!<br>
+    <span class="heart">♡</span>
+  </div>
+
+</main>
+
+<script>
+function openLetter() {
+  const letter = document.getElementById("letter");
+  letter.classList.remove("hidden");
+  letter.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+const stars = document.getElementById("stars");
+
+for (let i = 0; i < 45; i++) {
+  const star = document.createElement("span");
+  star.className = "star";
+  star.innerHTML = "✦";
+  star.style.left = Math.random() * 100 + "%";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.fontSize = (8 + Math.random() * 12) + "px";
+  star.style.animationDelay = Math.random() * 3 + "s";
+  stars.appendChild(star);
+}
+</script>
+
+</body>
+</html>
